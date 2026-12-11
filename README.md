@@ -14,5 +14,9 @@ All example code is synthetic; dependencies are public.
 | [array-column-object-result](issues/array-column-object-result/) | Selecting a column loses its object type |
 | [dbal-query-builder-sql](issues/dbal-query-builder-sql/) | Installing ORM makes DBAL SQL names look like PHP classes |
 
-Verified on Linux with `phpantom_lsp 0.11.1-580-gb759b41da`, commit
+Originally verified on Linux with `phpantom_lsp 0.11.1-580-gb759b41da`, commit
 `b759b41da61efc31c66e823245cc0118ef5f87bb` (upstream main on 2026-11-20).
+
+The [Doctrine/Symfony stall](issues/doctrine-symfony-stall/) was rerun on 2026-12-11
+with `phpantom_lsp 1.1.0-380-g99481a414` and still reproduces. Its README contains
+the updated timings and controls; the other projects were not rerun.
